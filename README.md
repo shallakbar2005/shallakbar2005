@@ -1,16 +1,33 @@
-## Hi there 👋
+### Halo, saya [Nama Kamu] 👋
 
-<!--
-**shallakbar2005/shallakbar2005** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Saya seorang **Web Developer** dan **Data Analyst** yang tertarik membangun aplikasi web fungsional serta mengolah data menjadi wawasan yang bermanfaat.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech Stack & Tools
+* **Frontend:** HTML, CSS, JavaScript, React
+* **Backend:** PHP, Laravel, Node.js
+* **Data & Scripting:** Python, SQL, Pandas
+* **Tools:** Git, GitHub, VS Code
+
+---
+
+### 🚀 Proyek Unggulan
+* **[Nama Proyek Web]** — Deskripsi singkat fitur utama dan masalah yang diselesaikan. *(React, Laravel, MySQL)* • [Live Demo](#) | [Source Code](#)
+* **[Nama Proyek Analisis Data]** — Eksplorasi dan visualisasi dataset tertentu menggunakan Python. *(Python, Pandas, Matplotlib)* • [Lihat Notebook](#)
+* **[Nama Proyek Lainnya]** — Aplikasi mobile atau proyek kuliah unggulan. *(Flutter / Dart)* • [Source Code](#)
+
+---
+
+### 📫 Terhubung dengan Saya
+* **LinkedIn:** [https://linkedin.com](https://linkedin.com)
+* **Portofolio / Website:** [domainkamu.com](https://domainkamu.com)
+* **Email:** emailkamu@example.com
+
+<picture data-importer="pacman">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shallakbar2005/shallakbar2005/pacman-output/pacman-contribution-graph-dark.svg?game=pacman">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shallakbar2005/shallakbar2005/pacman-output/pacman-contribution-graph.svg?game=pacman">
+  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/shallakbar2005/shallakbar2005/pacman-output/pacman-contribution-graph.svg?game=pacman">
+</picture>
+
+###
